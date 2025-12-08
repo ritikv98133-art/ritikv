@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Development — Final HTML Project (Light Blue)</title>
+  <style>
+    :root{
+      --primary: #4da6ff;      /* light blue */
+      --primary-dark: #2f8fe6;
+      --muted: #e9f5ff;
+      --border: #bfe6ff;
+      --text-muted: #556066;
+      --max-width:1000px;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin:0;
+      background:linear-gradient(180deg,#fbfdff,#f2f9ff);
+      color:#123;
+      display:flex;
+      justify-content:center;
+      padding:32px 16px 60px;
+    }
+
+    .card{
+      width:100%;
+      max-width:var(--max-width);
+      background:#fff;
+      border-radius:6px;
+      box-shadow:0 6px 18px rgba(47,143,230,0.08);
+      padding:22px 28px 36px;
+      border-top:6px solid var(--muted);
+    }
+
+    header{ text-align:center; }
+    .title{
+      font-size:24px;
+      font-weight:800;
+      color:var(--primary-dark);
+      margin:2px 0 6px;
+    }
+    .subtitle{
+      display:block;
+      background:var(--muted);
+      padding:8px 14px;
+      margin:8px auto 14px;
+      width:78%;
+      max-width:820px;
+      border-radius:4px;
+      font-weight:700;
+      color:var(--text-muted);
+      box-shadow:inset 0 -1px 0 rgba(0,0,0,0.02);
+    }
+
+    .profile-wrap{display:flex;justify-content:center;margin-bottom:10px}
+    .profile {
+      width:130px;height:130px;border-radius:50%;
+      border:6px solid #fff;box-shadow:0 0 0 6px rgba(77,166,255,0.06), 0 6px 18px rgba(18,30,50,0.06);
+      object-fit:cover;
+      background:linear-gradient(180deg,#fff,#f3fbff);
+    }
+
+    .section{
+      border-top:6px solid var(--muted);
+      padding-top:14px;margin-top:12px;
+    }
+    .section h3{
+      margin:0 0 10px 0;
+      font-size:16px;
+      color:var(--primary-dark);
+      padding-left:8px;
+      border-left:4px solid var(--primary);
+      display:inline-block;
+      padding:6px 12px;
+      border-radius:3px;
+      background:transparent;
+      font-weight:700;
+    }
+
+    .about p{margin:8px 0;color:#333;line-height:1.55}
+
+    /* Table */
+    .qual-table{width:100%;border-collapse:collapse;margin-top:10px;border-radius:4px;overflow:hidden}
+    .qual-table thead th{
+      background:linear-gradient(180deg,var(--primary),var(--primary-dark));
+      color:#fff;padding:12px;border:1px solid var(--border);font-weight:700;text-align:left
+    }
+    .qual-table td{padding:12px;border:1px solid var(--border);background:#fff;color:var(--text-muted)}
+    .qual-table tbody tr:nth-child(odd) td{background:#fbfeff}
+
+    ul.achievements{margin:10px 0 0 20px;color:var(--text-muted)}
+    ul.achievements li{margin:8px 0}
+
+    .footer{
+      margin-top:20px;text-align:center;color:#8b9498;font-size:13px;padding-top:8px
+    }
+
+    /* small screens */
+    @media (max-width:720px){
+      .title{font-size:20px}
+      .subtitle{width:94%}
+      .profile{width:110px;height:110px}
+      .qual-table thead th, .qual-table td{padding:8px}
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <header>
+      <div class="title"> Web Development – Final HTML Project </div>
+      <span class="subtitle">Portfolio of Rahul Verma</span>
+
+      <div class="profile-wrap">
+  <img class="profile" src="https://www.serigor.com/wp-content/uploads/2022/08/Top-6-Front-End-Web-Development-Tools-to-Increase-Your-Productivity-in-2020-1.jpg" alt="Profile Image">
+</div>
+    </header>
+
+    <section class="section about">
+      <h3>About Me</h3>
+      <p>Hello! I'm Rahul Verma — I enjoy designing meaningful digital experiences and teaching students how to approach problems with simplicity and focus.</p>
+    </section>
+
+    <section class="section">
+      <h3>Qualifications</h3>
+
+      <table class="qual-table" aria-label="Qualifications table">
+        <thead>
+          <tr>
+            <th style="width:45%">Qualification</th>
+            <th style="width:40%">Institute</th>
+            <th style="width:15%">Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10th Grade</td>
+            <td>Indian Public School</td>
+            <td>2022</td>
+          </tr>
+          <tr>
+            <td>12th Grade</td>
+            <td>Indian Public School</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>B.Tech(CSE)</td>
+            <td>JMIT</td>
+            <td>2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h3>Achievements &amp; Certificates</h3>
+      <ul class="achievements">
+        <li>Completed Basic C language (2025)</li>
+        <li>Won 2nd Place in Poster Making Competition (2025)</li>
+        <li>Donated Blood as a Volunteer (2025)</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h3>Hobbies</h3>
+      <p>Sketching, making simple UI designs, reading.</p>
+    </section>
+
+    <div class="footer">© 2025 Web Development Final Assessment</div>
+  </main>
+</body>
+</html>
